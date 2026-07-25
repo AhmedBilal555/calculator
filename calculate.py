@@ -7,5 +7,9 @@ if operator == "+":
     print("Result =", num1 + num2)
 elif operator == "-":
     print("Result =", num1 - num2)
+elif operator == "*":
+    print("Result =", num1 * num2)
+elif operator == "/":
+    print("Result =", num1 / num2)
 else:
     print("Invalid operator!")
